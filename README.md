@@ -1,3 +1,4 @@
 # TED
 
-All code, models (including trained model checkpoints), and data associated with this paper will be publicly released within one week of the paper's acceptance.
+We will open-source all code and data in January 2027.
+Please wait patiently.
